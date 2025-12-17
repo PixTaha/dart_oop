@@ -1,13 +1,18 @@
 class Person {
   String name;
   int age;
-
+  int? yearOld;
   Person(this.name, this.age) {
     print('------ I\'m Person Constructor I\'m Running now Here');
   }
 
-  Person.withDefaultAge(this.name) {
-    age = 28;
+  // ? this if variable is not Nullabel.
+  Person.withDefaultAge(this.name) : age = 25;
+
+  // * if Varialbe Nullable and you need to fill it.
+  // ! if i make it in varialbe Nut Null, Error.
+  Person.testNullableVaiable(this.name, this.age) {
+    yearOld = 2001;
   }
 
   void introduce() {
